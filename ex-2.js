@@ -6,7 +6,20 @@ let isWeekday;
 let hasBoughtProductFromITCategory;
 let hasAttendedDiscountEvent;
 let isPlatinum;
-
 let hasPromotion;
 
+lastMonthPaidMoreThan4000 = true;
+isWeekday = true;
+hasBoughtProductFromITCategory = false;
+hasAttendedDiscountEvent = true;
+isPlatinum = false;
+
+let isDiscountCase1 =
+  lastMonthPaidMoreThan4000 &&
+  isWeekday &&
+  !hasBoughtProductFromITCategory &&
+  !hasAttendedDiscountEvent;
+let isDiscountCase2 = isPlatinum;
+
+hasPromotion = isDiscountCase1 || isDiscountCase2;
 console.log(hasPromotion);
